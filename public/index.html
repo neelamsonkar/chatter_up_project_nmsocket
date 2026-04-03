@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChatterUp</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<header class="header">
+<h2>💬 ChatterUp</h2>
+<span id="welcome"></span>
+</header>
+
+<div class="main">
+
+<!-- USERS PANEL -->
+
+<div class="users-panel">
+<h3>Online Users</h3>
+<ul id="userList"></ul>
+</div>
+
+
+<!-- CHAT AREA -->
+
+<div class="chat-panel">
+
+<div id="messages" class="messages"></div>
+
+<div id="typing" class="typing"></div>
+
+<div class="message-box">
+<input
+id="messageInput"
+placeholder="Type message..."
+autocomplete="off"
+/>
+
+<button id="sendBtn">Send</button>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

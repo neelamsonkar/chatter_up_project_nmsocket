@@ -1,0 +1,19 @@
+{
+  "name": "chatterupapp",
+  "version": "1.0.0",
+  "description": "Containes node,mongo and socket programming",
+  "license": "ISC",
+  "author": "neelam-sonkar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1",
+    "mongoose": "^9.3.3",
+    "socket.io": "^4.8.3"
+  }
+}
